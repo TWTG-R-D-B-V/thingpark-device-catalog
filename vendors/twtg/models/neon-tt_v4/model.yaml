@@ -1,7 +1,7 @@
 # Commercial name of the model
 name: NEON Temperature Transmitter v4
 # Functional description of the product. Maximum 500 characters.
-description: "The NEON Temperature Transmitter provides insight on extreme temperatures and can send alerts if set triggers are reached. This folder contains the latest product documentation, please note that documents may be updated regularly."
+description: "The NEON Temperature Transmitter provides insight on extreme temperatures and can send alerts if set triggers are reached."
 # Logo of the device
 logo: twtg-tt.png
 # Product name & Version

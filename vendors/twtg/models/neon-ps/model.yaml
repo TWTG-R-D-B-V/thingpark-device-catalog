@@ -1,7 +1,7 @@
 # Commercial name of the model
 name: NEON Pressure Sensor v1
 # Functional description of the product. Maximum 500 characters.
-description: "The NEON Pressure Sensor measures pressure and can alert on pressure differences occurring. This folder contains the latest product documentation, please note that documents may be updated regularly."
+description: "The NEON Pressure Sensor measures pressure and can alert on pressure differences occurring."
 # Logo of the device
 logo: twtg-ps.jpg
 # ID(s) of the profile that defines the LoRaWAN characteristics of this model.
