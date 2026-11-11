@@ -37,7 +37,6 @@ modelId: twtg:neon-vb:4
 # Be careful: Once you chose a protocolId, it cannot be changed later
 protocolId:
   - twtg:neon-vb:4
-  - twtg:neon-vb-v4-1:1
 # Informative, maintained by Netmore: true when the driver of the first protocolId above ships a
 # BACnet/Modbus mapping (mapping.json, in Netmore's private catalog), so that the device can be
 # exposed through the BACnet and Modbus gateways. Checked: true requires that mapping.
@@ -82,57 +81,6 @@ examples:
     - "Measurement - X"
     - "Spectrum - X Acceleration"
     - "Statistics"
-  twtg:neon-vb-v4-1:1:
-    - "DevVersionReq"
-    - "DevVersionAns"
-    - "Configuration Update Request - Schedule - Transmitter Status - v0"
-    - "Configuration Update Request - Schedule - Transmitter Battery - v0"
-    - "Configuration Update Request - Schedule - Transmitter Battery - v1"
-    - "Configuration Update Request - Transmitter"
-    - "Factory Reset Request"
-    - "Past Measurement Request"
-    - "Transmitter Battery Reset Request"
-    - "Fragmented Uplink Start v0"
-    - "Fragmented Uplink Data v0"
-    - "Fragmented Uplink Stop v0"
-    - "Configuration Update Answer - Transmitter"
-    - "Factory Reset Answer"
-    - "Transmitter Battery Reset Answer"
-    - "Transmitter Battery v0"
-    - "Transmitter Battery v1"
-    - "Configuration Update Request - VB Alert V0"
-    - "Configuration Update Request - VB Alert V1"
-    - "Configuration Update Request - VB Asset"
-    - "Configuration Update Request - Schedule - VB Measurement for all axes"
-    - "Configuration Update Request - Schedule - VB Machine Fault Indicator for all axes"
-    - "Configuration Update Request - Schedule - VB acceleration spectrum for Z axis"
-    - "Configuration Update Request - Schedule - VB Statistics for X RMS Velocity"
-    - "Configuration Update Request - Schedule - VB Statistics for Y RMS Acceleration"
-    - "Configuration Update Request - Schedule - VB Statistics for Z Peak Acceleration"
-    - "Configuration Update Request - Schedule - VB Statistics for Temperature"
-    - "Configuration Update Request - VB Spectrum Alert"
-    - "Schedule Update Request - VB Measurement for all axes"
-    - "Schedule Update Request VB Machine Fault Indicator for all axes"
-    - "Schedule Update Request VB acceleration spectrum for Z axis"
-    - "Schedule Update Request VB triaxial measurement rms velocity"
-    - "Schedule Update Request All Statistics"
-    - "Schedule Update Answer v0 - transmitter_status"
-    - "Machine Fault Indicator V0"
-    - "Schedule Update Answer v0 - vb_measurement"
-    - "Transmitter Boot"
-    - "Transmitter Deactivated"
-    - "Alert"
-    - "Sensor Boot"
-    - "Statistics"
-    - "Time Waveform - Z"
-    - "Transmitter Status - v1"
-    - "Transmitter Status - v0"
-    - "Triaxial Measurement rms_velocity"
-    - "Measurement Envelope - X"
-    - "Measurement V0 - X"
-    - "Measurement V1 - X"
-    - "Spectrum V0 - X Acceleration"
-    - "Spectrum v1 - X Acceleration"
 LoRaWANRelay:
   canOperateAsARelay: false
   defaultRelayActivation: false

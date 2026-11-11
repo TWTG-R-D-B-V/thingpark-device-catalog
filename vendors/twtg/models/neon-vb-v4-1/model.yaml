@@ -1,9 +1,9 @@
 # Commercial name of the model
-name: NEON Steam Trap Sensor (DS-LD-02-00 with DS-SX-02-00)
+name: NEON Vibration Sensor v4.1 (DS-LD-02-00 with DS-VB-02-00)
 # Functional description of the product. Maximum 500 characters.
-description: "The NEON Steam Trap Sensor provides insight on steam traps. Triggers can be set, based on which the sensors can send alerts."
+description: "The NEON Vibration Sensor provides insight on vibrations (acceleration and velocity) of industrial equipment. Triggers can be set, based on which the sensors can send alerts."
 # Logo of the device
-logo: twtg-sts.png
+logo: twtg-vb.png
 # ID(s) of the profile that defines the LoRaWAN characteristics of this model.
 # id: as defined under /profiles.
 # lorawanDeviceProfileID: as defined by LoRa Alliance in https://read.uberflip.com/i/1507778-lora-alliance-vendor-id-apr2026/.
@@ -32,20 +32,20 @@ LoRaWANCertified: false
 # Always mandatory: `<vendorId>:<modelName>:<modelVersion>` (You should have only one per model)
 # Format: `<8 characters max>:<16 characters max>:<digits only>`
 # Be careful: Once you chose a model, it cannot be changed later
-modelId: twtg:neon-sts:1
+modelId: twtg:neon-vb-v4-1:1
 # <vendorId>:<protocolName>:<protocolVersion> Needed for linking the model with a specific driver -> must be the same one used in driver.yaml in the corresponding model (You might have several ones)
 # Format: `<8 characters max>:<16 characters max>:<digits only>`
 # Be careful: Once you chose a protocolId, it cannot be changed later
 protocolId:
-  - twtg:neon-sts:1
+  - twtg:neon-vb-v4-1:1
 # Informative, maintained by Netmore: true when the driver of the first protocolId above ships a
 # BACnet/Modbus mapping (mapping.json, in Netmore's private catalog), so that the device can be
 # exposed through the BACnet and Modbus gateways. Checked: true requires that mapping.
 supportedBACnetModbus: false
 # DataSheet URL (optional)
-specificationURL:
+specificationURL: https://github.com/TWTG-R-D-B-V/neon-product-documentation/tree/main/VB
 # User Guide URL (optional)
-userGuideURL: https://github.com/TWTG-R-D-B-V/neon-product-documentation/tree/main/SX/Installation%20%26%20Use
+userGuideURL: https://github.com/TWTG-R-D-B-V/neon-product-documentation/tree/main/VB/Installation%20%26%20Use
 # Informative, maintained by Netmore: the points that the private extractPoints of the driver of the first
 # protocolId above emits for this model, as <sensor>:<unitId> (ontology: https://github.com/actility/device-catalog/blob/main/template/sample-vendor/drivers/ONTOLOGY.md).
 # Leave it empty in a contribution: it is checked against the extractPoints output and a sensor that
@@ -54,7 +54,7 @@ sensors:
 # Driver examples
 # A list of examples description that are compatible with this model
 examples:
-  twtg:neon-sts:1:
+  twtg:neon-vb-v4-1:1:
     - "DevVersionReq"
     - "DevVersionAns"
     - "Configuration Update Request - Schedule - Transmitter Status - v0"
@@ -82,9 +82,7 @@ examples:
     - "Configuration Update Request - Schedule - VB Statistics for Y RMS Acceleration"
     - "Configuration Update Request - Schedule - VB Statistics for Z Peak Acceleration"
     - "Configuration Update Request - Schedule - VB Statistics for Temperature"
-    - "Configuration Update Request - Schedule - Steam Trap Measurement"
     - "Configuration Update Request - VB Spectrum Alert"
-    - "Configuration Update Request - Steam Trap Calibration"
     - "Schedule Update Request - VB Measurement for all axes"
     - "Schedule Update Request VB Machine Fault Indicator for all axes"
     - "Schedule Update Request VB acceleration spectrum for Z axis"
@@ -99,8 +97,6 @@ examples:
     - "Sensor Boot"
     - "Statistics"
     - "Time Waveform - Z"
-    - "Steam Trap Measurement"
-    - "Steam Trap Calibration Values"
     - "Transmitter Status - v1"
     - "Transmitter Status - v0"
     - "Triaxial Measurement rms_velocity"
