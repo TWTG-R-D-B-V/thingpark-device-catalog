@@ -1,5 +1,5 @@
 # Commercial name of the model
-name: NEON Temperature Transmitter v3 (DS-TT-01-xx)
+name: NEON Temperature Transmitter v3
 # Functional description of the product. Maximum 500 characters.
 description: "The NEON Temperature Transmitter provides insight on extreme temperatures and can send alerts if set triggers are reached. This folder contains the latest product documentation, please note that documents may be updated regularly."
 # Logo of the device

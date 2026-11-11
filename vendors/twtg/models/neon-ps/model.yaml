@@ -1,5 +1,5 @@
 # Commercial name of the model
-name: Pressure Sensor (DS-RT-02-00)
+name: NEON Pressure Sensor
 # Functional description of the product. Maximum 500 characters.
 description: "The NEON Pressure Sensor measures pressure and can alert on pressure differences occurring. This folder contains the latest product documentation, please note that documents may be updated regularly."
 # Logo of the device
