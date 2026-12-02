@@ -10,6 +10,7 @@ logo: twtg-ps.jpg
 # The lorawanDeviceProfileID consists of 8 upper-case hexadecimal characters, 4 characters for VendorID + 4 characters for VendorProfileID. Please consider using single (') or double (") quotation.
 deviceProfileIds:
     - id: twtg_RFGroup1_RP2-1.0.4_classA
+    - id: twtg_in865_1.0.4-RP2-1.0.1_classA
     - id: twtg_RFGroup2_RP2-1.0.4_classA
     - id: twtg_RFGroup3_1.0.4-RP2-1.0.1_classA
     - id: twtg_RFGroup4_1.0.4-RP2-1.0.1_classA
