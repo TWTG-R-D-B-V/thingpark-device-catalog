@@ -1,0 +1,20 @@
+# ID of the vendor to be used as an internal reference for Actility vendors.
+# Name of vendor is in lowercase with a maximum of 8 characters.
+id: apator
+# Formal/commercial name of the vendor to be used as a label.
+name: Apator
+# Simple description of the vendor.
+description: "Apator is a European manufacturer of smart metering solutions for water, heat, gas and electricity. Our portfolio includes ultrasonic water meters, communication modules, LoRaWAN relays and software platforms for remote meter reading, monitoring and data management."
+# LoRa-Alliance Vendor ID used for QR code.
+# It should be in hexadecimal format (2 octets). example: '000E'
+# Reference url: https://read.uberflip.com/i/1507778-lora-alliance-vendor-id-apr2026/
+# Please consider using single (') or double (") quotation 
+loRaAllianceVendorID: '0285'
+# Logo file name if different from <vendorId>.png (optional).
+logo: apator-logo.png
+# URL to the company website.
+websiteURL: https://www.apator.com/
+# URL to the company marketplace.
+marketplaceURL: https://www.apator.com/en/products-and-services/water-and-heat
+# Priority for an email or a phone number, otherwise an address.
+contact:
